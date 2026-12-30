@@ -1,0 +1,6 @@
+{
+  "name": "My Gallery",
+  "description": "Modern Android photo and video gallery with albums, full-screen zoom viewer, ExoPlayer video playback, private PIN vault, and trash restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
